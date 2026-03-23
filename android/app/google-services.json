@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038571260562",
+    "project_id": "skill-link-app",
+    "storage_bucket": "skill-link-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038571260562:android:4ca4b61be348d86fdef44b",
+        "android_client_info": {
+          "package_name": "com.example.my_project_fyp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgHzvcXw-t8KoG6X5RNDeaIJc4B79e4ug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
